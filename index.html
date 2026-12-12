@@ -1,175 +1,341 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parth Jadav | Developer Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Parth Jadav | Portfolio</title>
+<meta name="description" content="Parth Jadav - Computer Science and Engineering Student Portfolio">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Official technology icon library -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="glow glow-one"></div>
-<div class="glow glow-two"></div>
+<header>
+    <div class="container navbar">
 
-<header class="navbar">
-    <a href="#home" class="logo">Parth<span>.</span></a>
+        <a href="#home" class="logo">PARTH JADAV</a>
 
-    <button class="menu-btn" id="menuBtn">☰</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
 
-    <nav id="navMenu">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact" class="nav-contact">Contact Me ↗</a>
-    </nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="contact-link">Contact Me</a></li>
+        </ul>
+
+    </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
+    <div class="container hero-grid">
 
-    <div class="hero-content reveal">
-        <div class="available">
-            <span class="status-dot"></span>
-            Welcome to my portfolio
+        <div class="hero-content reveal">
+
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                WELCOME TO MY PORTFOLIO
+            </div>
+
+            <span class="hello-text">HELLO, I AM</span>
+
+            <h1>
+                <span class="gradient-text">PARTH JADAV</span>
+            </h1>
+
+            <h2 class="hero-subtitle">
+                Computer Science & Engineering Student
+            </h2>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    Explore My Work →
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/jadav-parth" target="_blank" rel="noopener">
+                    GitHub ↗
+                </a>
+
+                <a href="mailto:parthkjadav@gmail.com">
+                    Email ↗
+                </a>
+            </div>
+
         </div>
 
-        <p class="intro">HELLO, MY NAME IS</p>
+        <div class="profile-area reveal">
 
-        <h1>Parth <span>Jadav.</span></h1>
+            <div class="float-tag tag-one">💻 Developer</div>
 
-        <h2>Computer Science & Engineering Student</h2>
+            <div class="profile-card">
+                <div class="profile-circle">PJ</div>
+                <h3>Parth Jadav</h3>
+                <p>Learning • Building • Growing</p>
+            </div>
 
-        <p class="hero-description">
-            Passionate about software development,
-            modern technologies and building meaningful applications.
-        </p>
+            <div class="float-tag tag-two">🚀 Always Learning</div>
 
-        <div class="hero-buttons">
-            <a href="#projects" class="btn primary">Explore My Work ↗</a>
-            <a href="#contact" class="btn secondary">Contact Me</a>
         </div>
-
-        <div class="social-links">
-            <a href="https://github.com/jadav-parth" target="_blank">GitHub ↗</a>
-            <a href="mailto:parthkjadav@gmail.com">Email ↗</a>
-        </div>
-    </div>
-
-    <div class="hero-visual reveal">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-
-        <div class="profile-card">
-            <div class="profile-icon">PJ</div>
-            <h3>Parth Jadav</h3>
-            <p>Developer in Progress</p>
-            <div class="profile-line"></div>
-            <span>CREATIVE • CURIOUS • CONSISTENT</span>
-        </div>
-
-        <div class="float-card float-one">💻 Development</div>
-        <div class="float-card float-two">✨ Always Learning</div>
-    </div>
-
-</section>
-
-<section class="about section" id="about">
-    <div class="section-heading reveal">
-        <span>GET TO KNOW ME</span>
-        <h2>About <em>Me</em></h2>
-    </div>
-
-    <div class="about-box reveal">
-        <p>
-            I am a Computer Science & Engineering student
-            pursuing a Diploma in Computer Engineering.
-            I am interested in software development,
-            web technologies and creating useful applications.
-            I enjoy exploring new technologies and
-            continuously improving my skills.
-        </p>
-    </div>
-</section>
-
-<section class="skills section" id="skills">
-    <div class="section-heading reveal">
-        <span>MY TECHNOLOGIES</span>
-        <h2>Skills & <em>Tools</em></h2>
-    </div>
-
-    <div class="skill-grid">
-        <div class="skill-card reveal">Dart</div>
-        <div class="skill-card reveal">Flutter</div>
-        <div class="skill-card reveal">Python</div>
-        <div class="skill-card reveal">PHP</div>
-        <div class="skill-card reveal">Laravel</div>
-        <div class="skill-card reveal">HTML & CSS</div>
-        <div class="skill-card reveal">JavaScript</div>
-        <div class="skill-card reveal">Git & GitHub</div>
-    </div>
-</section>
-
-<section class="projects section" id="projects">
-    <div class="section-heading reveal">
-        <span>WHAT I HAVE BEEN BUILDING</span>
-        <h2>Featured <em>Projects</em></h2>
-    </div>
-
-    <div class="project-grid">
-
-        <article class="project-card reveal">
-            <div class="project-number">01 / PROJECT</div>
-            <div class="project-icon">🧾</div>
-            <h3>BillPoint</h3>
-            <p>Smart Invoice Generator & Billing Management System.</p>
-            <span class="project-tech">Flutter • Dart</span>
-        </article>
-
-        <article class="project-card reveal">
-            <div class="project-number">02 / PROJECT</div>
-            <div class="project-icon">🎓</div>
-            <h3>StudentEdu</h3>
-            <p>Student Academic Management Portal.</p>
-            <span class="project-tech">Web Development</span>
-        </article>
-
-        <article class="project-card reveal">
-            <div class="project-number">03 / PROJECT</div>
-            <div class="project-icon">💰</div>
-            <h3>WalletWise</h3>
-            <p>Personal Finance Management System.</p>
-            <span class="project-tech">Flutter • Dart</span>
-        </article>
 
     </div>
 </section>
 
-<section class="contact section" id="contact">
-    <div class="contact-box reveal">
-        <span>LET'S CONNECT</span>
-        <h2>Have an idea? Let's <em>talk.</em></h2>
-        <p>I am always interested in learning and connecting with developers.</p>
-        <a href="mailto:parthkjadav@gmail.com" class="btn primary">
-            Say Hello ↗
-        </a>
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">ABOUT ME</span>
+            <h2>Get to Know Me</h2>
+            <p>A little introduction about my journey and interests.</p>
+        </div>
+
+        <div class="about-card reveal">
+            <p>
+                Hello! I am <strong>Parth Jadav</strong>, a Diploma
+                Computer Science & Engineering student.
+
+                I have an interest in software development, mobile
+                application development and web technologies.
+
+                I enjoy learning programming languages, exploring
+                development tools and working on practical projects.
+                I believe in continuous learning, creativity and
+                improving my technical skills through experience.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">MY EXPERTISE</span>
+            <h2>Technologies I Work With</h2>
+            <p>Technologies and tools I am learning and using.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <i class="devicon-dart-plain colored"></i>
+                <h3>Dart</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-flutter-plain colored"></i>
+                <h3>Flutter</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-python-plain colored"></i>
+                <h3>Python</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-php-plain colored"></i>
+                <h3>PHP</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-laravel-original colored"></i>
+                <h3>Laravel</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-html5-plain colored"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-css3-plain colored"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="devicon-javascript-plain colored"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">MY WORK</span>
+            <h2>Featured Projects</h2>
+            <p>Projects from my development and learning journey.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card reveal">
+                <div class="project-top">
+                    <div class="project-letter">B</div>
+                </div>
+
+                <div class="project-content">
+                    <h3>BillPoint</h3>
+                    <p>
+                        Smart Invoice Generator & Billing Management
+                        System designed to simplify billing activities.
+                    </p>
+                    <span class="project-tech">Flutter • Dart</span>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-top">
+                    <div class="project-letter">S</div>
+                </div>
+
+                <div class="project-content">
+                    <h3>StudentEdu</h3>
+                    <p>
+                        Student Academic Management Portal for
+                        managing academic information and activities.
+                    </p>
+                    <span class="project-tech">Web Development</span>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-top">
+                    <div class="project-letter">W</div>
+                </div>
+
+                <div class="project-content">
+                    <h3>WalletWise</h3>
+                    <p>
+                        Personal Finance Management System for
+                        tracking expenses and managing budgets.
+                    </p>
+                    <span class="project-tech">Flutter • Dart</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+    <div class="container">
+
+        <div class="contact-card reveal">
+            <span class="section-label" style="color:#ffebe1">
+                GET IN TOUCH
+            </span>
+
+            <h2>Let's Connect Together.</h2>
+
+            <p>
+                Have an idea, a project or want to connect?
+                Feel free to reach out. I would be happy to connect
+                and discuss technology.
+            </p>
+
+            <a href="mailto:parthkjadav@gmail.com" class="btn">
+                ✉ Send Me an Email →
+            </a>
+        </div>
+
     </div>
 </section>
 
 </main>
 
 <footer>
-    <a href="#home" class="logo">Parth<span>.</span></a>
-    <p>Designed & Built by Parth Jadav</p>
-    <p>© 2026 All Rights Reserved.</p>
+    <div class="container">
+        © 2026 Parth Jadav. All Rights Reserved.
+    </div>
 </footer>
 
-<script src="script.js"></script>
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("open") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.textContent = "☰";
+    });
+});
+
+// Scroll reveal animation
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// Active navigation
+const sections = document.querySelectorAll("main section[id]");
+const navItems = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", () => {
+    let current = "home";
+
+    sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 150) {
+            current = section.id;
+        }
+    });
+
+    navItems.forEach(link => {
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + current
+        );
+    });
+});
+</script>
+
 </body>
 </html>
