@@ -4,51 +4,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Parth Jadav | Portfolio</title>
+    <title>Parth Jadav | Developer Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <h2>Parth.</h2>
+<div class="glow glow-one"></div>
+<div class="glow glow-two"></div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header class="navbar">
+    <a href="#home" class="logo">Parth<span>.</span></a>
 
-    <section class="hero" id="home">
-        <h1>Hello, I am <span>Parth Jadav</span></h1>
+    <button class="menu-btn" id="menuBtn">☰</button>
 
-        <h3>Computer Science & Engineering Student</h3>
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Contact Me ↗</a>
+    </nav>
+</header>
 
-        <p>
-            I am passionate about software development
-            and building applications.
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content reveal">
+        <div class="available">
+            <span class="status-dot"></span>
+            Welcome to my portfolio
+        </div>
+
+        <p class="intro">HELLO, MY NAME IS</p>
+
+        <h1>Parth <span>Jadav.</span></h1>
+
+        <h2>Computer Science & Engineering Student</h2>
+
+        <p class="hero-description">
+            Passionate about software development,
+            modern technologies and building meaningful applications.
         </p>
-    </section>
-    
-<section id="about" class="about">
-    <h2>About Me</h2>
 
-    <p>
-        I am a Computer Science & Engineering student
-        pursuing a Diploma in Computer Engineering.
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">Explore My Work ↗</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
 
-        I am interested in software development,
-        web technologies and building useful applications.
+        <div class="social-links">
+            <a href="https://github.com/jadav-parth" target="_blank">GitHub ↗</a>
+            <a href="mailto:parthkjadav@gmail.com">Email ↗</a>
+        </div>
+    </div>
 
-        I enjoy learning new technologies and
-        improving my development skills.
-    </p>
+    <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="profile-card">
+            <div class="profile-icon">PJ</div>
+            <h3>Parth Jadav</h3>
+            <p>Developer in Progress</p>
+            <div class="profile-line"></div>
+            <span>CREATIVE • CURIOUS • CONSISTENT</span>
+        </div>
+
+        <div class="float-card float-one">💻 Development</div>
+        <div class="float-card float-two">✨ Always Learning</div>
+    </div>
+
 </section>
 
+<section class="about section" id="about">
+    <div class="section-heading reveal">
+        <span>GET TO KNOW ME</span>
+        <h2>About <em>Me</em></h2>
+    </div>
 
+    <div class="about-box reveal">
+        <p>
+            I am a Computer Science & Engineering student
+            pursuing a Diploma in Computer Engineering.
+            I am interested in software development,
+            web technologies and creating useful applications.
+            I enjoy exploring new technologies and
+            continuously improving my skills.
+        </p>
+    </div>
+</section>
+
+<section class="skills section" id="skills">
+    <div class="section-heading reveal">
+        <span>MY TECHNOLOGIES</span>
+        <h2>Skills & <em>Tools</em></h2>
+    </div>
+
+    <div class="skill-grid">
+        <div class="skill-card reveal">Dart</div>
+        <div class="skill-card reveal">Flutter</div>
+        <div class="skill-card reveal">Python</div>
+        <div class="skill-card reveal">PHP</div>
+        <div class="skill-card reveal">Laravel</div>
+        <div class="skill-card reveal">HTML & CSS</div>
+        <div class="skill-card reveal">JavaScript</div>
+        <div class="skill-card reveal">Git & GitHub</div>
+    </div>
+</section>
+
+<section class="projects section" id="projects">
+    <div class="section-heading reveal">
+        <span>WHAT I HAVE BEEN BUILDING</span>
+        <h2>Featured <em>Projects</em></h2>
+    </div>
+
+    <div class="project-grid">
+
+        <article class="project-card reveal">
+            <div class="project-number">01 / PROJECT</div>
+            <div class="project-icon">🧾</div>
+            <h3>BillPoint</h3>
+            <p>Smart Invoice Generator & Billing Management System.</p>
+            <span class="project-tech">Flutter • Dart</span>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-number">02 / PROJECT</div>
+            <div class="project-icon">🎓</div>
+            <h3>StudentEdu</h3>
+            <p>Student Academic Management Portal.</p>
+            <span class="project-tech">Web Development</span>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-number">03 / PROJECT</div>
+            <div class="project-icon">💰</div>
+            <h3>WalletWise</h3>
+            <p>Personal Finance Management System.</p>
+            <span class="project-tech">Flutter • Dart</span>
+        </article>
+
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <div class="contact-box reveal">
+        <span>LET'S CONNECT</span>
+        <h2>Have an idea? Let's <em>talk.</em></h2>
+        <p>I am always interested in learning and connecting with developers.</p>
+        <a href="mailto:parthkjadav@gmail.com" class="btn primary">
+            Say Hello ↗
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">Parth<span>.</span></a>
+    <p>Designed & Built by Parth Jadav</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
