@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+
 :root {
     --primary: #4169e1;
     --purple: #7658e8;
@@ -835,5 +837,293 @@ footer {
     .reveal {
         opacity: 1;
         transform: none;
+    }
+}
+
+
+/* =====================================================
+   PREMIUM TYPOGRAPHY & VISUAL POLISH
+   ===================================================== */
+
+:root {
+    --primary: #4169e1;
+    --purple: #7658e8;
+    --dark: #111827;
+    --text: #64748b;
+    --bg: #f7f9ff;
+    --white: #ffffff;
+    --border: #e7ecf5;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* Header name */
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1.4px;
+    color: var(--dark);
+    transition: color .25s ease, transform .25s ease;
+}
+
+.logo:hover {
+    color: var(--primary);
+    transform: translateY(-1px);
+}
+
+/* Main hero name */
+.hello-text {
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #74809a;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(52px, 6.8vw, 82px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -5px;
+    margin-top: 13px;
+}
+
+.gradient-text {
+    background: linear-gradient(105deg, #315bd6 5%, #6c5ce7 55%, #9b62e9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-subtitle {
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.45px;
+    color: #596579;
+    line-height: 1.65;
+}
+
+/* Consistent heading typography */
+.section-heading h2,
+.contact-card h2,
+.profile-card h3,
+.project-content h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+/* More refined navigation */
+header {
+    background: rgba(255, 255, 255, .92);
+    border-bottom: 1px solid rgba(224, 231, 243, .9);
+    box-shadow: 0 5px 25px rgba(28, 47, 91, .035);
+}
+
+.nav-links a {
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Hero spacing and background */
+.hero {
+    background: linear-gradient(180deg, #fbfcff 0%, #f5f7ff 100%);
+}
+
+.eyebrow {
+    box-shadow: 0 8px 25px rgba(65, 105, 225, .06);
+}
+
+/* Buttons */
+.btn {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    border-radius: 10px;
+}
+
+.btn-primary {
+    background: linear-gradient(110deg, #4169e1, #665de5);
+    box-shadow: 0 10px 24px rgba(65, 105, 225, .22);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(110deg, #3156ce, #594bd6);
+}
+
+.btn-outline {
+    box-shadow: 0 5px 18px rgba(24, 39, 75, .035);
+}
+
+/* Profile card */
+.profile-card {
+    background: linear-gradient(145deg, #315bd6 0%, #655ce3 58%, #8661e8 100%);
+    box-shadow: 0 28px 70px rgba(65, 83, 190, .25);
+}
+
+.profile-circle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 54px;
+    font-weight: 700;
+    letter-spacing: -3px;
+    background: rgba(255, 255, 255, .16);
+    border: 2px solid rgba(255, 255, 255, .65);
+    box-shadow: 0 12px 30px rgba(25, 35, 100, .12);
+}
+
+.profile-card h3 {
+    font-size: 25px;
+    letter-spacing: -.7px;
+}
+
+.profile-card p {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    letter-spacing: .15px;
+}
+
+.float-tag {
+    border: 1px solid rgba(231, 236, 245, .9);
+    box-shadow: 0 12px 32px rgba(26, 43, 85, .10);
+}
+
+/* Sections and cards */
+section:not(.hero) {
+    position: relative;
+}
+
+.section-heading h2 {
+    color: #172033;
+}
+
+.about-card,
+.skill-card,
+.project-card {
+    box-shadow: 0 12px 35px rgba(31, 48, 88, .045);
+}
+
+.about-card {
+    border-radius: 22px;
+    padding: 46px;
+}
+
+.about-card p {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.skill-card {
+    border-radius: 18px;
+    min-height: 150px;
+}
+
+.skill-card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.project-card {
+    border-radius: 20px;
+}
+
+.project-top {
+    background: linear-gradient(135deg, #e9efff 0%, #f1edff 100%);
+}
+
+.project-letter {
+    font-family: 'Space Grotesk', sans-serif;
+    border: 1px solid rgba(255, 255, 255, .9);
+    border-radius: 22px;
+}
+
+.project-content h3 {
+    font-size: 20px;
+}
+
+.project-content p {
+    font-weight: 500;
+}
+
+.project-tech {
+    border-radius: 8px;
+    letter-spacing: .2px;
+}
+
+/* Contact section */
+.contact-card {
+    background: linear-gradient(115deg, #315bd6 0%, #655ce3 58%, #8060e6 100%);
+    border-radius: 26px;
+}
+
+.contact-card h2 {
+    letter-spacing: -1.4px;
+}
+
+/* Footer */
+footer {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+}
+
+/* Tablet */
+@media (max-width: 950px) {
+    .hero h1 {
+        font-size: clamp(48px, 8vw, 68px);
+        letter-spacing: -3px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .logo {
+        font-size: 22px;
+        letter-spacing: -1px;
+    }
+
+    .hello-text {
+        font-size: 12px;
+        letter-spacing: 3.5px;
+    }
+
+    .hero h1 {
+        font-size: clamp(37px, 9.5vw, 51px);
+        line-height: 1.08;
+        letter-spacing: -2.5px;
+    }
+
+    .hero-subtitle {
+        font-size: 15px;
+    }
+
+    .section-heading h2 {
+        letter-spacing: -.8px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+
+    .profile-card h3 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 380px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+        letter-spacing: -2px;
     }
 }
