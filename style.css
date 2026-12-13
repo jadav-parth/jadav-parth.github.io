@@ -343,6 +343,17 @@ header {
     50% { transform: translateY(-8px); }
 }
 
+.card-resume-btn {
+    transition: all 0.3s ease;
+}
+
+.card-resume-btn:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
 /* SECTIONS COMMON */
 section {
     padding: 85px 0;
