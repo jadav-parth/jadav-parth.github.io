@@ -211,7 +211,7 @@ header {
 }
 
 .gradient-text {
-    background: linear-gradient(135deg, var(--dark) 10%, var(--primary) 55%, var(--purple) 100%);
+    background: linear-gradient(135deg, #2563eb 0%, var(--primary) 50%, var(--purple) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -254,6 +254,8 @@ header {
 }
 
 .profile-card {
+    position: relative;
+    z-index: 1;
     background: var(--white);
     border: 1px solid var(--border);
     border-radius: 26px;
@@ -299,6 +301,7 @@ header {
 
 .float-tag {
     position: absolute;
+    z-index: 10;
     background: var(--white);
     border: 1px solid var(--border);
     padding: 10px 16px;
@@ -380,8 +383,8 @@ section {
 /* SKILLS SECTION */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
 }
 
 .skill-card {
@@ -581,6 +584,10 @@ footer {
 
     .nav-links.open {
         display: flex;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .about-card {
