@@ -1,6 +1,6 @@
 # Parth Jadav – Portfolio
 
-A modern and responsive personal portfolio website showcasing my skills, projects, education, and development journey.
+A modern and responsive personal portfolio website showcasing my skills, projects, and development journey.
 
 ## 🚀 Features
 - Modern UI Design
