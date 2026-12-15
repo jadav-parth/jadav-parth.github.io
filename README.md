@@ -18,7 +18,7 @@ A modern and responsive personal portfolio website showcasing my skills, project
 [Visit My Portfolio](https://jadav-parth.github.io)
 
 ## 👨‍💻 Developer
-**Parth Jadav**
+#**Parth Jadav**
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jadav-parth)
 
